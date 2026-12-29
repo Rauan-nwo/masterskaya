@@ -1,0 +1,12 @@
+*.glb
+/*.bin
+*.npz
+_s/
+out/
+*.log
+*.html
+!index.html
+!smotr.html
+!telo/stranica.html
+!golos/golos.html
+golos/audio/

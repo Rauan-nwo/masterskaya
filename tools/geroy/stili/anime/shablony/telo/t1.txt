@@ -1,0 +1,10 @@
+Original character model sheet: FULL BODY turnaround of an anime character with the complete outfit.
+
+LAYOUT: one landscape 3:2 image, plain flat light grey background, exactly FOUR full-body views of the SAME character standing in one horizontal row, all at exactly the same scale and on the same ground line: 1) straight front view, 2) three-quarter view turned 45 degrees facing left, 3) pure side profile facing left, 4) straight back view. Orthographic technical turnaround, no perspective distortion, camera at chest height. The top of the head, chin, shoulders, waist, crotch, knees and soles lie on the same horizontal lines in all four views. The figure fills almost the full height of the image; nothing is cropped, the views do not touch or overlap.
+POSE: neutral A-pose, body upright and symmetrical, both arms straight and held down and away from the body at about 40 degrees in the front and back views, so there is a clear empty gap between arms and torso; hands open and relaxed with fingers slightly apart; legs straight, feet a little apart, toes pointing forward, clear gap between the legs. In the side view the arm hangs straight down.
+
+THE CHARACTER: exactly the person from the attached head sheet: {who}. {figure}, fully dressed. {role}
+
+OUTFIT (practical, designed, every part has a purpose): {outfit}
+
+STYLE: premium modern anime film character model sheet, cel shading: flat colour with one crisp shadow edge, thin confident dark ink contour lines of even width, large clean shapes, few large folds, soft light from the upper left. Same line and two-tone shading manner as the attached head sheet. No text, no letters, no numbers, no guide lines, no logo, no emblem, no watermark.

@@ -1,0 +1,12 @@
+node_modules/
+production/*
+!production/P010-novyy-geroy/
+production/**/_*/
+production/**/out/
+konstruktor/atelye.html
+konstruktor/out/
+__pycache__/
+*.log
+.DS_Store
+key*.txt
+*api-key*

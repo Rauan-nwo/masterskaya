@@ -1,0 +1,3 @@
+# Готовая модель -> точки и картинка для мерок. python iz_glb.py <hero.glb> <папка>: model.npz (V,I,uv) и kraska.png
+import sys,io,struct,json; import numpy as np; from PIL import Image; sys.path.insert(0,__file__.replace('\\','/').rsplit('/',2)[0]+'/golova'); from glb import glb
+f,o=sys.argv[1:3]; j,acc=glb(f); p=j['meshes'][0]['primitives'][0]; a=p['attributes']; np.savez(o+'/model.npz',V=acc(a['POSITION']),I=acc(p['indices']).reshape(-1,3),uv=acc(a['TEXCOORD_0'])); v=j['bufferViews'][j['images'][0]['bufferView']]; b=open(f,'rb').read(); n=struct.unpack('<I',b[12:16])[0]; k=28+n+v.get('byteOffset',0); Image.open(io.BytesIO(b[k:k+v['byteLength']])).convert('RGB').save(o+'/kraska.png',compress_level=1)

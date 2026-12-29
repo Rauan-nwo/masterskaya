@@ -1,0 +1,4 @@
+# вся голова с листа: bash sborka.sh [golova|volosy|uho|vse]
+cd "$(dirname "$0")"; [ -f forma.env ] && . ./forma.env; PY="${PY:-python} -X utf8"; T=../../tools/golova; ICT="${ICT:-../../../ict-facekit/FaceXModel}"; [ -f "$ICT/generic_neutral_mesh.obj" ] || { echo "нет набора лица: скачай https://github.com/USC-ICT/ICT-FaceKit в папку ict-facekit рядом с мастерской"; exit 1; }; w=${1:-vse}; export CHERTY=cherty.json
+if [ $w = vse ] || [ $w = golova ]; then $PY $T/list_v_maski.py mery.json _s/maski && GW=200 GLUBINA=glubina.json $PY $T/po_konturam.py _s/maski _s/maski/kam.json $ICT _s/p1.npz | tail -2 && $PY $T/sverka_list.py _s/p1.npz _s/maski && BEZ_TELA=1 $PY $T/golova.py - _s/p1.npz $ICT golova.bin | tail -1; fi
+if [ $w != uho ]; then $PY $T/volosy.py pricheska.json _s/p1.npz volosy.bin & fi; if [ $w != volosy ]; then $PY $T/uho.py uho.json _s/p1.npz uho.bin & fi; wait

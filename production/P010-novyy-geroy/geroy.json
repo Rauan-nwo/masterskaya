@@ -1,0 +1,10 @@
+{
+ "_": "имя на странице, голос (файлы golos/say_<голос>.json и golos/audio/mix_<голос>.mp3; пусто - без речи), лист тела, имя готовой страницы",
+ "stil": "anime",
+ "imya": "Героиня целиком",
+ "golos": "Вера",
+ "list": "refs/telo/t1.png",
+ "stranica": "geroinya_telo.html",
+ "imya_golovy": "Новая героиня",
+ "golova": "geroinya.html"
+}

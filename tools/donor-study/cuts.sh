@@ -1,0 +1,1 @@
+v=$1; ffmpeg -hide_banner -nostats -i vid/$v.mp4 -an -vf "scale=320:-2,select='gt(scene,0.22)',showinfo" -f null - 2>&1 | grep -o "pts_time:[0-9.]*" | cut -d: -f2 > $v.cuts; echo "$v склеек $(wc -l < $v.cuts)"

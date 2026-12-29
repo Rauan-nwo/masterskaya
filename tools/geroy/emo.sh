@@ -1,0 +1,4 @@
+# Эмоции с листов: bash tools/geroy/emo.sh <папка героя> -> рты и веки в rot.json, брови в lico.json (эмоции), проверка _s/rty.png, _s/veki.png, _s/brovi.png, _s/emo1..3_sr.png
+cd "$(dirname "$0")/../.."; T=$PWD/tools/golova; cd ${1%/} || exit 1; mkdir -p _s; for k in 0 1 2 3 4 5 6 7 8; do [ -f refs/emo/e$k.png ] || { echo "нет refs/emo/e$k.png"; exit 1; }; done
+python -X utf8 $T/../geroy/obrazec_emo.py . | tail -1; python -X utf8 $T/rty.py listy_emo.json rot.json _s/rty.png && python -X utf8 $T/glaza.py listy_emo.json rot.json _s/veki.png && python -X utf8 $T/brovi.py listy_emo.json lico.json rot.json _s/brovi.png --pishi || exit 1
+bash sverka_emo.sh emo1 злость,крик,боль,страх; bash sverka_emo.sh emo2 смех,хохот,радость,удивление; bash sverka_emo.sh emo3 грусть,усмешка,скука,спокойно; echo "смотреть _s/rty.png, _s/veki.png, _s/brovi.png, _s/emo1_sr.png, emo2_sr.png, emo3_sr.png (лист сверху, герой снизу)"

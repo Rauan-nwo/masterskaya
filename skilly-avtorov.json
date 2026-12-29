@@ -1,0 +1,2074 @@
+[
+{
+"n": "3d-generalist",
+"g": "3D и анимация",
+"r": "codepawl/creator-generalist",
+"p": "plugins/3d-generalist/skills/3d-generalist",
+"l": "MIT"
+},
+{
+"n": "animate-characters",
+"g": "3D и анимация",
+"r": "codepawl/creator-generalist",
+"p": "plugins/3d-generalist/skills/animate-characters",
+"l": "MIT"
+},
+{
+"n": "animation-direction",
+"g": "3D и анимация",
+"r": "DisturbedMediaGroup/claude-animation-skill",
+"p": "",
+"l": "MIT"
+},
+{
+"n": "animation-engine",
+"g": "3D и анимация",
+"r": "nocodehack/animation-engine",
+"p": ".agents/skills/animation-engine",
+"l": "Apache-2.0"
+},
+{
+"n": "anime-character-in-code",
+"g": "3D и анимация",
+"r": "andrewtdiz/anime-pilot",
+"p": ".claude/skills/anime-character-in-code",
+"l": "MIT"
+},
+{
+"n": "blender-by-parts",
+"g": "3D и анимация",
+"r": "cth9191/blender-to-web",
+"p": "skills/blender-by-parts",
+"l": "MIT"
+},
+{
+"n": "blender-to-web",
+"g": "3D и анимация",
+"r": "cth9191/blender-to-web",
+"p": "skills/blender-to-web",
+"l": "MIT"
+},
+{
+"n": "business-motion-film",
+"g": "3D и анимация",
+"r": "echris6/motion-video-kit",
+"p": "business-motion-film",
+"l": "MIT"
+},
+{
+"n": "cartoon-3d-short",
+"g": "3D и анимация",
+"r": "mromidev/claude-animated-shorts",
+"p": "",
+"l": "MIT"
+},
+{
+"n": "emilkowalski-motion",
+"g": "3D и анимация",
+"r": "nexu-io/open-design",
+"p": "skills/emilkowalski-motion",
+"l": "Apache-2.0"
+},
+{
+"n": "fal-3d",
+"g": "3D и анимация",
+"r": "nexu-io/open-design",
+"p": "skills/fal-3d",
+"l": "Apache-2.0"
+},
+{
+"n": "flutter-animating-apps",
+"g": "3D и анимация",
+"r": "nexu-io/open-design",
+"p": "skills/flutter-animating-apps",
+"l": "Apache-2.0"
+},
+{
+"n": "gsap-core",
+"g": "3D и анимация",
+"r": "greensock/gsap-skills",
+"p": "skills/gsap-core",
+"l": "MIT"
+},
+{
+"n": "gsap-frameworks",
+"g": "3D и анимация",
+"r": "greensock/gsap-skills",
+"p": "skills/gsap-frameworks",
+"l": "MIT"
+},
+{
+"n": "gsap-performance",
+"g": "3D и анимация",
+"r": "greensock/gsap-skills",
+"p": "skills/gsap-performance",
+"l": "MIT"
+},
+{
+"n": "gsap-plugins",
+"g": "3D и анимация",
+"r": "greensock/gsap-skills",
+"p": "skills/gsap-plugins",
+"l": "MIT"
+},
+{
+"n": "gsap-react",
+"g": "3D и анимация",
+"r": "greensock/gsap-skills",
+"p": "skills/gsap-react",
+"l": "MIT"
+},
+{
+"n": "gsap-scrolltrigger",
+"g": "3D и анимация",
+"r": "greensock/gsap-skills",
+"p": "skills/gsap-scrolltrigger",
+"l": "MIT"
+},
+{
+"n": "gsap-timeline",
+"g": "3D и анимация",
+"r": "greensock/gsap-skills",
+"p": "skills/gsap-timeline",
+"l": "MIT"
+},
+{
+"n": "gsap-utils",
+"g": "3D и анимация",
+"r": "greensock/gsap-skills",
+"p": "skills/gsap-utils",
+"l": "MIT"
+},
+{
+"n": "handdraw-skill",
+"g": "3D и анимация",
+"r": "ToBeWin/HandDraw-Skill",
+"p": "",
+"l": "MIT"
+},
+{
+"n": "huashu-art-motion",
+"g": "3D и анимация",
+"r": "alchaincyf/huashu-art-motion",
+"p": "",
+"l": "MIT"
+},
+{
+"n": "javascript-animation",
+"g": "3D и анимация",
+"r": "iart-ai/javascript-animation-skills",
+"p": "skills/javascript-animation",
+"l": "MIT"
+},
+{
+"n": "manim-composer",
+"g": "3D и анимация",
+"r": "adithya-s-k/manim_skill",
+"p": "skills/manim-composer",
+"l": "MIT"
+},
+{
+"n": "manimce-best-practices",
+"g": "3D и анимация",
+"r": "adithya-s-k/manim_skill",
+"p": "skills/manimce-best-practices",
+"l": "MIT"
+},
+{
+"n": "manimgl-best-practices",
+"g": "3D и анимация",
+"r": "adithya-s-k/manim_skill",
+"p": "skills/manimgl-best-practices",
+"l": "MIT"
+},
+{
+"n": "mockup-device-3d",
+"g": "3D и анимация",
+"r": "nexu-io/open-design",
+"p": "skills/mockup-device-3d",
+"l": "Apache-2.0"
+},
+{
+"n": "model-characters",
+"g": "3D и анимация",
+"r": "codepawl/creator-generalist",
+"p": "plugins/3d-generalist/skills/model-characters",
+"l": "MIT"
+},
+{
+"n": "motion",
+"g": "3D и анимация",
+"r": "LunaAI519/motion-skill",
+"p": "",
+"l": "MIT"
+},
+{
+"n": "motion-design",
+"g": "3D и анимация",
+"r": "nexu-io/open-design",
+"p": "skills/motion-design",
+"l": "Apache-2.0"
+},
+{
+"n": "polyfork",
+"g": "3D и анимация",
+"r": "lucas-martinic/polyfork-agents",
+"p": "plugins/polyfork/skills/polyfork",
+"l": "MIT"
+},
+{
+"n": "procedural-blender-animation",
+"g": "3D и анимация",
+"r": "remi-kailli/blender-procedural-animation-skill",
+"p": "skills/procedural-blender-animation",
+"l": "своя, прочитай у автора"
+},
+{
+"n": "remotion",
+"g": "3D и анимация",
+"r": "nexu-io/open-design",
+"p": "skills/remotion",
+"l": "Apache-2.0"
+},
+{
+"n": "rig-characters",
+"g": "3D и анимация",
+"r": "codepawl/creator-generalist",
+"p": "plugins/3d-generalist/skills/rig-characters",
+"l": "MIT"
+},
+{
+"n": "sculpt-models",
+"g": "3D и анимация",
+"r": "codepawl/creator-generalist",
+"p": "plugins/3d-generalist/skills/sculpt-models",
+"l": "MIT"
+},
+{
+"n": "shader-dev",
+"g": "3D и анимация",
+"r": "MiniMax-AI/skills",
+"p": "skills/shader-dev",
+"l": "MIT"
+},
+{
+"n": "three-d-body-animation",
+"g": "3D и анимация",
+"r": "remi-kailli/blender-procedural-animation-skill",
+"p": "skills/three-d-body-animation",
+"l": "своя, прочитай у автора"
+},
+{
+"n": "three-d-rigging",
+"g": "3D и анимация",
+"r": "remi-kailli/blender-procedural-animation-skill",
+"p": "skills/three-d-rigging",
+"l": "своя, прочитай у автора"
+},
+{
+"n": "threejs",
+"g": "3D и анимация",
+"r": "nexu-io/open-design",
+"p": "skills/threejs",
+"l": "Apache-2.0"
+},
+{
+"n": "use-3d-software",
+"g": "3D и анимация",
+"r": "codepawl/creator-generalist",
+"p": "plugins/3d-generalist/skills/use-3d-software",
+"l": "MIT"
+},
+{
+"n": "visualize-in-3d",
+"g": "3D и анимация",
+"r": "codepawl/creator-generalist",
+"p": "plugins/3d-generalist/skills/visualize-in-3d",
+"l": "MIT"
+},
+{
+"n": "8-bit-orbit-video-template",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/8-bit-orbit-video-template",
+"l": "Apache-2.0"
+},
+{
+"n": "edit-video",
+"g": "Видео нейросетью",
+"r": "codepawl/creator-generalist",
+"p": "plugins/2d-generalist/skills/edit-video",
+"l": "MIT"
+},
+{
+"n": "fal-generate",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/fal-generate",
+"l": "Apache-2.0"
+},
+{
+"n": "fal-image-edit",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/fal-image-edit",
+"l": "Apache-2.0"
+},
+{
+"n": "fal-kling-o3",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/fal-kling-o3",
+"l": "Apache-2.0"
+},
+{
+"n": "fal-lip-sync",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/fal-lip-sync",
+"l": "Apache-2.0"
+},
+{
+"n": "fal-realtime",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/fal-realtime",
+"l": "Apache-2.0"
+},
+{
+"n": "fal-restore",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/fal-restore",
+"l": "Apache-2.0"
+},
+{
+"n": "fal-train",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/fal-train",
+"l": "Apache-2.0"
+},
+{
+"n": "fal-tryon",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/fal-tryon",
+"l": "Apache-2.0"
+},
+{
+"n": "fal-upscale",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/fal-upscale",
+"l": "Apache-2.0"
+},
+{
+"n": "fal-video-edit",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/fal-video-edit",
+"l": "Apache-2.0"
+},
+{
+"n": "fal-vision",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/fal-vision",
+"l": "Apache-2.0"
+},
+{
+"n": "frame-data-chart-nyt",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/frame-data-chart-nyt",
+"l": "Apache-2.0"
+},
+{
+"n": "frame-flowchart-sticky",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/frame-flowchart-sticky",
+"l": "Apache-2.0"
+},
+{
+"n": "frame-glitch-title",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/frame-glitch-title",
+"l": "Apache-2.0"
+},
+{
+"n": "frame-light-leak-cinema",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/frame-light-leak-cinema",
+"l": "Apache-2.0"
+},
+{
+"n": "frame-liquid-bg-hero",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/frame-liquid-bg-hero",
+"l": "Apache-2.0"
+},
+{
+"n": "frame-logo-outro",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/frame-logo-outro",
+"l": "Apache-2.0"
+},
+{
+"n": "frame-macos-notification",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/frame-macos-notification",
+"l": "Apache-2.0"
+},
+{
+"n": "pixelbin-media",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/pixelbin-media",
+"l": "Apache-2.0"
+},
+{
+"n": "sora",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/sora",
+"l": "Apache-2.0"
+},
+{
+"n": "swiss-user-research-video-template",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/swiss-user-research-video-template",
+"l": "Apache-2.0"
+},
+{
+"n": "venice-audio-music",
+"g": "Видео нейросетью",
+"r": "veniceai/skills",
+"p": "skills/venice-audio-music",
+"l": "MIT"
+},
+{
+"n": "venice-audio-speech",
+"g": "Видео нейросетью",
+"r": "veniceai/skills",
+"p": "skills/venice-audio-speech",
+"l": "MIT"
+},
+{
+"n": "venice-image-edit",
+"g": "Видео нейросетью",
+"r": "veniceai/skills",
+"p": "skills/venice-image-edit",
+"l": "MIT"
+},
+{
+"n": "venice-image-generate",
+"g": "Видео нейросетью",
+"r": "veniceai/skills",
+"p": "skills/venice-image-generate",
+"l": "MIT"
+},
+{
+"n": "venice-video",
+"g": "Видео нейросетью",
+"r": "veniceai/skills",
+"p": "skills/venice-video",
+"l": "MIT"
+},
+{
+"n": "video",
+"g": "Видео нейросетью",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/video",
+"l": "MIT"
+},
+{
+"n": "video-downloader",
+"g": "Видео нейросетью",
+"r": "ComposioHQ/awesome-claude-skills",
+"p": "video-downloader",
+"l": "не указана"
+},
+{
+"n": "video-hyperframes",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/video-hyperframes",
+"l": "Apache-2.0"
+},
+{
+"n": "watch-video",
+"g": "Видео нейросетью",
+"r": "codepawl/creator-generalist",
+"p": "plugins/watch-video/skills/watch-video",
+"l": "MIT"
+},
+{
+"n": "weread-year-in-review-video-template",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/weread-year-in-review-video-template",
+"l": "Apache-2.0"
+},
+{
+"n": "youtube-clipper",
+"g": "Видео нейросетью",
+"r": "nexu-io/open-design",
+"p": "skills/youtube-clipper",
+"l": "Apache-2.0"
+},
+{
+"n": "algorithmic-art",
+"g": "Картинки",
+"r": "anthropics/skills",
+"p": "skills/algorithmic-art",
+"l": "не указана"
+},
+{
+"n": "article-magazine",
+"g": "Картинки",
+"r": "nexu-io/open-design",
+"p": "skills/article-magazine",
+"l": "Apache-2.0"
+},
+{
+"n": "artifacts-builder",
+"g": "Картинки",
+"r": "ComposioHQ/awesome-claude-skills",
+"p": "artifacts-builder",
+"l": "не указана"
+},
+{
+"n": "canvas-design",
+"g": "Картинки",
+"r": "ComposioHQ/awesome-claude-skills",
+"p": "canvas-design",
+"l": "не указана"
+},
+{
+"n": "card-twitter",
+"g": "Картинки",
+"r": "nexu-io/open-design",
+"p": "skills/card-twitter",
+"l": "Apache-2.0"
+},
+{
+"n": "card-xiaohongshu",
+"g": "Картинки",
+"r": "nexu-io/open-design",
+"p": "skills/card-xiaohongshu",
+"l": "Apache-2.0"
+},
+{
+"n": "claude-drawing",
+"g": "Картинки",
+"r": "cloveric/claude-drawing-skill",
+"p": "",
+"l": "MIT"
+},
+{
+"n": "deck-open-slide-canvas",
+"g": "Картинки",
+"r": "nexu-io/open-design",
+"p": "skills/deck-open-slide-canvas",
+"l": "Apache-2.0"
+},
+{
+"n": "diagram",
+"g": "Картинки",
+"r": "garrytan/gstack",
+"p": "diagram",
+"l": "MIT"
+},
+{
+"n": "ecommerce-image-workflow",
+"g": "Картинки",
+"r": "nexu-io/open-design",
+"p": "skills/ecommerce-image-workflow",
+"l": "Apache-2.0"
+},
+{
+"n": "gif-sticker-maker",
+"g": "Картинки",
+"r": "MiniMax-AI/skills",
+"p": "skills/gif-sticker-maker",
+"l": "MIT"
+},
+{
+"n": "gpt-tasteskill",
+"g": "Картинки",
+"r": "nexu-io/open-design",
+"p": "skills/gpt-tasteskill",
+"l": "Apache-2.0"
+},
+{
+"n": "hand-drawn-diagrams",
+"g": "Картинки",
+"r": "muthuishere/hand-drawn-diagrams",
+"p": "",
+"l": "своя, прочитай у автора"
+},
+{
+"n": "html-ppt-retro-quarterly-review",
+"g": "Картинки",
+"r": "nexu-io/open-design",
+"p": "skills/html-ppt-retro-quarterly-review",
+"l": "Apache-2.0"
+},
+{
+"n": "image",
+"g": "Картинки",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/image",
+"l": "MIT"
+},
+{
+"n": "image-enhancer",
+"g": "Картинки",
+"r": "ComposioHQ/awesome-claude-skills",
+"p": "image-enhancer",
+"l": "не указана"
+},
+{
+"n": "image-to-code-skill",
+"g": "Картинки",
+"r": "nexu-io/open-design",
+"p": "skills/image-to-code-skill",
+"l": "Apache-2.0"
+},
+{
+"n": "imagegen",
+"g": "Картинки",
+"r": "openai/skills",
+"p": "skills/.system/imagegen",
+"l": "не указана"
+},
+{
+"n": "imagegen-frontend-mobile",
+"g": "Картинки",
+"r": "nexu-io/open-design",
+"p": "skills/imagegen-frontend-mobile",
+"l": "Apache-2.0"
+},
+{
+"n": "imagegen-frontend-web",
+"g": "Картинки",
+"r": "nexu-io/open-design",
+"p": "skills/imagegen-frontend-web",
+"l": "Apache-2.0"
+},
+{
+"n": "imagen",
+"g": "Картинки",
+"r": "nexu-io/open-design",
+"p": "skills/imagen",
+"l": "Apache-2.0"
+},
+{
+"n": "nanobanana-ppt",
+"g": "Картинки",
+"r": "nexu-io/open-design",
+"p": "skills/nanobanana-ppt",
+"l": "Apache-2.0"
+},
+{
+"n": "poster-hero",
+"g": "Картинки",
+"r": "nexu-io/open-design",
+"p": "skills/poster-hero",
+"l": "Apache-2.0"
+},
+{
+"n": "slack-gif-creator",
+"g": "Картинки",
+"r": "anthropics/skills",
+"p": "skills/slack-gif-creator",
+"l": "не указана"
+},
+{
+"n": "web-artifacts-builder",
+"g": "Картинки",
+"r": "anthropics/skills",
+"p": "skills/web-artifacts-builder",
+"l": "не указана"
+},
+{
+"n": "ai-music-album",
+"g": "Звук и речь",
+"r": "nexu-io/open-design",
+"p": "skills/ai-music-album",
+"l": "Apache-2.0"
+},
+{
+"n": "design-sound",
+"g": "Звук и речь",
+"r": "codepawl/creator-generalist",
+"p": "plugins/design-sound/skills/design-sound",
+"l": "MIT"
+},
+{
+"n": "faster-whisper",
+"g": "Звук и речь",
+"r": "ThePlasmak/faster-whisper",
+"p": "",
+"l": "MIT"
+},
+{
+"n": "soundtrack",
+"g": "Звук и речь",
+"r": "iart-ai/javascript-animation-skills",
+"p": "skills/soundtrack",
+"l": "MIT"
+},
+{
+"n": "speech",
+"g": "Звук и речь",
+"r": "openai/skills",
+"p": "skills/.curated/speech",
+"l": "не указана"
+},
+{
+"n": "data-report",
+"g": "Документы и таблицы",
+"r": "nexu-io/open-design",
+"p": "skills/data-report",
+"l": "Apache-2.0"
+},
+{
+"n": "deck-guizang-editorial",
+"g": "Документы и таблицы",
+"r": "nexu-io/open-design",
+"p": "skills/deck-guizang-editorial",
+"l": "Apache-2.0"
+},
+{
+"n": "deck-swiss-international",
+"g": "Документы и таблицы",
+"r": "nexu-io/open-design",
+"p": "skills/deck-swiss-international",
+"l": "Apache-2.0"
+},
+{
+"n": "doc",
+"g": "Документы и таблицы",
+"r": "nexu-io/open-design",
+"p": "skills/doc",
+"l": "Apache-2.0"
+},
+{
+"n": "doc-coauthoring",
+"g": "Документы и таблицы",
+"r": "anthropics/skills",
+"p": "skills/doc-coauthoring",
+"l": "не указана"
+},
+{
+"n": "doc-kami-parchment",
+"g": "Документы и таблицы",
+"r": "nexu-io/open-design",
+"p": "skills/doc-kami-parchment",
+"l": "Apache-2.0"
+},
+{
+"n": "document-generate",
+"g": "Документы и таблицы",
+"r": "garrytan/gstack",
+"p": "document-generate",
+"l": "MIT"
+},
+{
+"n": "document-release",
+"g": "Документы и таблицы",
+"r": "garrytan/gstack",
+"p": "document-release",
+"l": "MIT"
+},
+{
+"n": "docx",
+"g": "Документы и таблицы",
+"r": "anthropics/skills",
+"p": "skills/docx",
+"l": "не указана"
+},
+{
+"n": "frontend-slides",
+"g": "Документы и таблицы",
+"r": "zarazhangrui/frontend-slides",
+"p": "",
+"l": "MIT"
+},
+{
+"n": "landing-report",
+"g": "Документы и таблицы",
+"r": "garrytan/gstack",
+"p": "landing-report",
+"l": "MIT"
+},
+{
+"n": "make-pdf",
+"g": "Документы и таблицы",
+"r": "garrytan/gstack",
+"p": "make-pdf",
+"l": "MIT"
+},
+{
+"n": "minimax-docx",
+"g": "Документы и таблицы",
+"r": "MiniMax-AI/skills",
+"p": "skills/minimax-docx",
+"l": "MIT"
+},
+{
+"n": "minimax-pdf",
+"g": "Документы и таблицы",
+"r": "MiniMax-AI/skills",
+"p": "skills/minimax-pdf",
+"l": "MIT"
+},
+{
+"n": "pdf",
+"g": "Документы и таблицы",
+"r": "anthropics/skills",
+"p": "skills/pdf",
+"l": "не указана"
+},
+{
+"n": "ppt-keynote",
+"g": "Документы и таблицы",
+"r": "nexu-io/open-design",
+"p": "skills/ppt-keynote",
+"l": "Apache-2.0"
+},
+{
+"n": "pptx",
+"g": "Документы и таблицы",
+"r": "anthropics/skills",
+"p": "skills/pptx",
+"l": "не указана"
+},
+{
+"n": "pptx-generator",
+"g": "Документы и таблицы",
+"r": "MiniMax-AI/skills",
+"p": "skills/pptx-generator",
+"l": "MIT"
+},
+{
+"n": "pptx-html-fidelity-audit",
+"g": "Документы и таблицы",
+"r": "nexu-io/open-design",
+"p": "skills/pptx-html-fidelity-audit",
+"l": "Apache-2.0"
+},
+{
+"n": "resume-modern",
+"g": "Документы и таблицы",
+"r": "nexu-io/open-design",
+"p": "skills/resume-modern",
+"l": "Apache-2.0"
+},
+{
+"n": "slides",
+"g": "Документы и таблицы",
+"r": "nexu-io/open-design",
+"p": "skills/slides",
+"l": "Apache-2.0"
+},
+{
+"n": "xlsx",
+"g": "Документы и таблицы",
+"r": "anthropics/skills",
+"p": "skills/xlsx",
+"l": "не указана"
+},
+{
+"n": "ab-testing",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/ab-testing",
+"l": "MIT"
+},
+{
+"n": "ad-creative",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/ad-creative",
+"l": "MIT"
+},
+{
+"n": "ads",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/ads",
+"l": "MIT"
+},
+{
+"n": "ai-seo",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/ai-seo",
+"l": "MIT"
+},
+{
+"n": "analytics",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/analytics",
+"l": "MIT"
+},
+{
+"n": "aso",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/aso",
+"l": "MIT"
+},
+{
+"n": "brand-extract",
+"g": "Продвижение и продажи",
+"r": "nexu-io/open-design",
+"p": "skills/brand-extract",
+"l": "Apache-2.0"
+},
+{
+"n": "brand-guidelines",
+"g": "Продвижение и продажи",
+"r": "ComposioHQ/awesome-claude-skills",
+"p": "brand-guidelines",
+"l": "не указана"
+},
+{
+"n": "brandkit",
+"g": "Продвижение и продажи",
+"r": "nexu-io/open-design",
+"p": "skills/brandkit",
+"l": "Apache-2.0"
+},
+{
+"n": "churn-prevention",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/churn-prevention",
+"l": "MIT"
+},
+{
+"n": "co-marketing",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/co-marketing",
+"l": "MIT"
+},
+{
+"n": "cold-email",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/cold-email",
+"l": "MIT"
+},
+{
+"n": "community-marketing",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/community-marketing",
+"l": "MIT"
+},
+{
+"n": "competitive-ads-extractor",
+"g": "Продвижение и продажи",
+"r": "ComposioHQ/awesome-claude-skills",
+"p": "competitive-ads-extractor",
+"l": "не указана"
+},
+{
+"n": "competitor-profiling",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/competitor-profiling",
+"l": "MIT"
+},
+{
+"n": "competitors",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/competitors",
+"l": "MIT"
+},
+{
+"n": "content-strategy",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/content-strategy",
+"l": "MIT"
+},
+{
+"n": "copy-editing",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/copy-editing",
+"l": "MIT"
+},
+{
+"n": "copywriting",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/copywriting",
+"l": "MIT"
+},
+{
+"n": "cro",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/cro",
+"l": "MIT"
+},
+{
+"n": "customer-research",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/customer-research",
+"l": "MIT"
+},
+{
+"n": "directory-submissions",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/directory-submissions",
+"l": "MIT"
+},
+{
+"n": "domain-name-brainstormer",
+"g": "Продвижение и продажи",
+"r": "ComposioHQ/awesome-claude-skills",
+"p": "domain-name-brainstormer",
+"l": "не указана"
+},
+{
+"n": "emails",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/emails",
+"l": "MIT"
+},
+{
+"n": "export-download-debugging",
+"g": "Продвижение и продажи",
+"r": "nexu-io/open-design",
+"p": "skills/export-download-debugging",
+"l": "Apache-2.0"
+},
+{
+"n": "free-tools",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/free-tools",
+"l": "MIT"
+},
+{
+"n": "launch",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/launch",
+"l": "MIT"
+},
+{
+"n": "lead-magnets",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/lead-magnets",
+"l": "MIT"
+},
+{
+"n": "marketing-council",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/marketing-council",
+"l": "MIT"
+},
+{
+"n": "marketing-ideas",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/marketing-ideas",
+"l": "MIT"
+},
+{
+"n": "marketing-loops",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/marketing-loops",
+"l": "MIT"
+},
+{
+"n": "marketing-plan",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/marketing-plan",
+"l": "MIT"
+},
+{
+"n": "marketing-psychology",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/marketing-psychology",
+"l": "MIT"
+},
+{
+"n": "offers",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/offers",
+"l": "MIT"
+},
+{
+"n": "onboarding",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/onboarding",
+"l": "MIT"
+},
+{
+"n": "paywall-upgrade-cro",
+"g": "Продвижение и продажи",
+"r": "nexu-io/open-design",
+"p": "skills/paywall-upgrade-cro",
+"l": "Apache-2.0"
+},
+{
+"n": "paywalls",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/paywalls",
+"l": "MIT"
+},
+{
+"n": "popups",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/popups",
+"l": "MIT"
+},
+{
+"n": "pricing",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/pricing",
+"l": "MIT"
+},
+{
+"n": "product-marketing",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/product-marketing",
+"l": "MIT"
+},
+{
+"n": "programmatic-seo",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/programmatic-seo",
+"l": "MIT"
+},
+{
+"n": "prospecting",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/prospecting",
+"l": "MIT"
+},
+{
+"n": "public-relations",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/public-relations",
+"l": "MIT"
+},
+{
+"n": "reference-design-contract",
+"g": "Продвижение и продажи",
+"r": "nexu-io/open-design",
+"p": "skills/reference-design-contract",
+"l": "Apache-2.0"
+},
+{
+"n": "referrals",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/referrals",
+"l": "MIT"
+},
+{
+"n": "revops",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/revops",
+"l": "MIT"
+},
+{
+"n": "sales-enablement",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/sales-enablement",
+"l": "MIT"
+},
+{
+"n": "screenshots-marketing",
+"g": "Продвижение и продажи",
+"r": "nexu-io/open-design",
+"p": "skills/screenshots-marketing",
+"l": "Apache-2.0"
+},
+{
+"n": "seo-audit",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/seo-audit",
+"l": "MIT"
+},
+{
+"n": "signup",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/signup",
+"l": "MIT"
+},
+{
+"n": "sms",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/sms",
+"l": "MIT"
+},
+{
+"n": "social",
+"g": "Продвижение и продажи",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/social",
+"l": "MIT"
+},
+{
+"n": "social-reddit-card",
+"g": "Продвижение и продажи",
+"r": "nexu-io/open-design",
+"p": "skills/social-reddit-card",
+"l": "Apache-2.0"
+},
+{
+"n": "social-spotify-card",
+"g": "Продвижение и продажи",
+"r": "nexu-io/open-design",
+"p": "skills/social-spotify-card",
+"l": "Apache-2.0"
+},
+{
+"n": "social-x-post-card",
+"g": "Продвижение и продажи",
+"r": "nexu-io/open-design",
+"p": "skills/social-x-post-card",
+"l": "Apache-2.0"
+},
+{
+"n": "after-hours-editorial-template",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/after-hours-editorial-template",
+"l": "Apache-2.0"
+},
+{
+"n": "agent-browser",
+"g": "Сайты и приложения",
+"r": "vercel-labs/agent-browser",
+"p": "skills/agent-browser",
+"l": "Apache-2.0"
+},
+{
+"n": "apple-hig",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/apple-hig",
+"l": "Apache-2.0"
+},
+{
+"n": "browse",
+"g": "Сайты и приложения",
+"r": "garrytan/gstack",
+"p": "browse",
+"l": "MIT"
+},
+{
+"n": "brutalist-skill",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/brutalist-skill",
+"l": "Apache-2.0"
+},
+{
+"n": "color-expert",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/color-expert",
+"l": "Apache-2.0"
+},
+{
+"n": "design-brief",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/design-brief",
+"l": "Apache-2.0"
+},
+{
+"n": "design-consultation",
+"g": "Сайты и приложения",
+"r": "garrytan/gstack",
+"p": "design-consultation",
+"l": "MIT"
+},
+{
+"n": "design-html",
+"g": "Сайты и приложения",
+"r": "garrytan/gstack",
+"p": "design-html",
+"l": "MIT"
+},
+{
+"n": "design-md",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/design-md",
+"l": "Apache-2.0"
+},
+{
+"n": "design-review",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/design-review",
+"l": "Apache-2.0"
+},
+{
+"n": "design-shotgun",
+"g": "Сайты и приложения",
+"r": "garrytan/gstack",
+"p": "design-shotgun",
+"l": "MIT"
+},
+{
+"n": "digits-fintech-swiss-template",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/digits-fintech-swiss-template",
+"l": "Apache-2.0"
+},
+{
+"n": "editorial-burgundy-principles-template",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/editorial-burgundy-principles-template",
+"l": "Apache-2.0"
+},
+{
+"n": "faq-page",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/faq-page",
+"l": "Apache-2.0"
+},
+{
+"n": "field-notes-editorial-template",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/field-notes-editorial-template",
+"l": "Apache-2.0"
+},
+{
+"n": "figma-code-connect-components",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/figma-code-connect-components",
+"l": "Apache-2.0"
+},
+{
+"n": "figma-create-design-system-rules",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/figma-create-design-system-rules",
+"l": "Apache-2.0"
+},
+{
+"n": "figma-create-new-file",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/figma-create-new-file",
+"l": "Apache-2.0"
+},
+{
+"n": "figma-generate-design",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/figma-generate-design",
+"l": "Apache-2.0"
+},
+{
+"n": "figma-generate-library",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/figma-generate-library",
+"l": "Apache-2.0"
+},
+{
+"n": "figma-implement-design",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/figma-implement-design",
+"l": "Apache-2.0"
+},
+{
+"n": "figma-use",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/figma-use",
+"l": "Apache-2.0"
+},
+{
+"n": "frontend-design",
+"g": "Сайты и приложения",
+"r": "anthropics/skills",
+"p": "skills/frontend-design",
+"l": "не указана"
+},
+{
+"n": "frontend-dev",
+"g": "Сайты и приложения",
+"r": "MiniMax-AI/skills",
+"p": "skills/frontend-dev",
+"l": "MIT"
+},
+{
+"n": "frontend-skill",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/frontend-skill",
+"l": "Apache-2.0"
+},
+{
+"n": "full-page-screenshot",
+"g": "Сайты и приложения",
+"r": "LewisLiu007/full-page-screenshot",
+"p": "",
+"l": "не указана"
+},
+{
+"n": "impeccable-design-polish",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/impeccable-design-polish",
+"l": "Apache-2.0"
+},
+{
+"n": "ios-clean",
+"g": "Сайты и приложения",
+"r": "garrytan/gstack",
+"p": "ios-clean",
+"l": "MIT"
+},
+{
+"n": "ios-design-review",
+"g": "Сайты и приложения",
+"r": "garrytan/gstack",
+"p": "ios-design-review",
+"l": "MIT"
+},
+{
+"n": "ios-fix",
+"g": "Сайты и приложения",
+"r": "garrytan/gstack",
+"p": "ios-fix",
+"l": "MIT"
+},
+{
+"n": "ios-qa",
+"g": "Сайты и приложения",
+"r": "garrytan/gstack",
+"p": "ios-qa",
+"l": "MIT"
+},
+{
+"n": "ios-sync",
+"g": "Сайты и приложения",
+"r": "garrytan/gstack",
+"p": "ios-sync",
+"l": "MIT"
+},
+{
+"n": "login-flow",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/login-flow",
+"l": "Apache-2.0"
+},
+{
+"n": "mcp-builder",
+"g": "Сайты и приложения",
+"r": "ComposioHQ/awesome-claude-skills",
+"p": "mcp-builder",
+"l": "не указана"
+},
+{
+"n": "minimalist-skill",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/minimalist-skill",
+"l": "Apache-2.0"
+},
+{
+"n": "open-gstack-browser",
+"g": "Сайты и приложения",
+"r": "garrytan/gstack",
+"p": "open-gstack-browser",
+"l": "MIT"
+},
+{
+"n": "output-skill",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/output-skill",
+"l": "Apache-2.0"
+},
+{
+"n": "plan-design-review",
+"g": "Сайты и приложения",
+"r": "garrytan/gstack",
+"p": "plan-design-review",
+"l": "MIT"
+},
+{
+"n": "platform-design",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/platform-design",
+"l": "Apache-2.0"
+},
+{
+"n": "redesign-skill",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/redesign-skill",
+"l": "Apache-2.0"
+},
+{
+"n": "release-notes-one-pager",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/release-notes-one-pager",
+"l": "Apache-2.0"
+},
+{
+"n": "replicate",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/replicate",
+"l": "Apache-2.0"
+},
+{
+"n": "screenshot",
+"g": "Сайты и приложения",
+"r": "openai/skills",
+"p": "skills/.curated/screenshot",
+"l": "не указана"
+},
+{
+"n": "setup-browser-cookies",
+"g": "Сайты и приложения",
+"r": "garrytan/gstack",
+"p": "setup-browser-cookies",
+"l": "MIT"
+},
+{
+"n": "shadcn-ui",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/shadcn-ui",
+"l": "Apache-2.0"
+},
+{
+"n": "soft-skill",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/soft-skill",
+"l": "Apache-2.0"
+},
+{
+"n": "stitch-loop",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/stitch-loop",
+"l": "Apache-2.0"
+},
+{
+"n": "stitch-skill",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/stitch-skill",
+"l": "Apache-2.0"
+},
+{
+"n": "swiftui-design",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/swiftui-design",
+"l": "Apache-2.0"
+},
+{
+"n": "swiss-creative-mode-template",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/swiss-creative-mode-template",
+"l": "Apache-2.0"
+},
+{
+"n": "taste-skill",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/taste-skill",
+"l": "Apache-2.0"
+},
+{
+"n": "taste-skill-v1",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/taste-skill-v1",
+"l": "Apache-2.0"
+},
+{
+"n": "theme-factory",
+"g": "Сайты и приложения",
+"r": "ComposioHQ/awesome-claude-skills",
+"p": "theme-factory",
+"l": "не указана"
+},
+{
+"n": "ui-skills",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/ui-skills",
+"l": "Apache-2.0"
+},
+{
+"n": "ui-ux-pro-max",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/ui-ux-pro-max",
+"l": "Apache-2.0"
+},
+{
+"n": "web-design-guidelines",
+"g": "Сайты и приложения",
+"r": "nexu-io/open-design",
+"p": "skills/web-design-guidelines",
+"l": "Apache-2.0"
+},
+{
+"n": "webapp-testing",
+"g": "Сайты и приложения",
+"r": "ComposioHQ/awesome-claude-skills",
+"p": "webapp-testing",
+"l": "не указана"
+},
+{
+"n": "2d-generalist",
+"g": "Разное и работа с кодом",
+"r": "codepawl/creator-generalist",
+"p": "plugins/2d-generalist/skills/2d-generalist",
+"l": "MIT"
+},
+{
+"n": "_gstack-command",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "",
+"l": "MIT"
+},
+{
+"n": "anidoodle",
+"g": "Разное и работа с кодом",
+"r": "alexgreensh/anidoodle",
+"p": "skills/anidoodle",
+"l": "Apache-2.0"
+},
+{
+"n": "autoplan",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "autoplan",
+"l": "MIT"
+},
+{
+"n": "benchmark",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "benchmark",
+"l": "MIT"
+},
+{
+"n": "benchmark-models",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "benchmark-models",
+"l": "MIT"
+},
+{
+"n": "brainstorming",
+"g": "Разное и работа с кодом",
+"r": "obra/superpowers",
+"p": "skills/brainstorming",
+"l": "MIT"
+},
+{
+"n": "canary",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "canary",
+"l": "MIT"
+},
+{
+"n": "careful",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "careful",
+"l": "MIT"
+},
+{
+"n": "claude-api",
+"g": "Разное и работа с кодом",
+"r": "anthropics/skills",
+"p": "skills/claude-api",
+"l": "не указана"
+},
+{
+"n": "codex",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "codex",
+"l": "MIT"
+},
+{
+"n": "context-restore",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "context-restore",
+"l": "MIT"
+},
+{
+"n": "context-save",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "context-save",
+"l": "MIT"
+},
+{
+"n": "creative-director",
+"g": "Разное и работа с кодом",
+"r": "smixs/creative-director-skill",
+"p": "creative-director",
+"l": "CC-BY-4.0"
+},
+{
+"n": "d3-visualization",
+"g": "Разное и работа с кодом",
+"r": "nexu-io/open-design",
+"p": "skills/d3-visualization",
+"l": "Apache-2.0"
+},
+{
+"n": "devex-review",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "devex-review",
+"l": "MIT"
+},
+{
+"n": "enhance-prompt",
+"g": "Разное и работа с кодом",
+"r": "nexu-io/open-design",
+"p": "skills/enhance-prompt",
+"l": "Apache-2.0"
+},
+{
+"n": "freeze",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "freeze",
+"l": "MIT"
+},
+{
+"n": "gstack",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "",
+"l": "MIT"
+},
+{
+"n": "gstack-upgrade",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "gstack-upgrade",
+"l": "MIT"
+},
+{
+"n": "guard",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "guard",
+"l": "MIT"
+},
+{
+"n": "hatch-pet",
+"g": "Разное и работа с кодом",
+"r": "openai/skills",
+"p": "skills/.curated/hatch-pet",
+"l": "не указана"
+},
+{
+"n": "health",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "health",
+"l": "MIT"
+},
+{
+"n": "internal-comms",
+"g": "Разное и работа с кодом",
+"r": "ComposioHQ/awesome-claude-skills",
+"p": "internal-comms",
+"l": "не указана"
+},
+{
+"n": "land-and-deploy",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "land-and-deploy",
+"l": "MIT"
+},
+{
+"n": "learn",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "learn",
+"l": "MIT"
+},
+{
+"n": "office-hours",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "office-hours",
+"l": "MIT"
+},
+{
+"n": "pair-agent",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "pair-agent",
+"l": "MIT"
+},
+{
+"n": "plan-ceo-review",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "plan-ceo-review",
+"l": "MIT"
+},
+{
+"n": "plan-devex-review",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "plan-devex-review",
+"l": "MIT"
+},
+{
+"n": "plan-eng-review",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "plan-eng-review",
+"l": "MIT"
+},
+{
+"n": "plan-tune",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "plan-tune",
+"l": "MIT"
+},
+{
+"n": "pr-feedback-quality-gate",
+"g": "Разное и работа с кодом",
+"r": "nexu-io/open-design",
+"p": "skills/pr-feedback-quality-gate",
+"l": "Apache-2.0"
+},
+{
+"n": "research-decision-room",
+"g": "Разное и работа с кодом",
+"r": "nexu-io/open-design",
+"p": "skills/research-decision-room",
+"l": "Apache-2.0"
+},
+{
+"n": "retro",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "retro",
+"l": "MIT"
+},
+{
+"n": "review",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "review",
+"l": "MIT"
+},
+{
+"n": "schema",
+"g": "Разное и работа с кодом",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/schema",
+"l": "MIT"
+},
+{
+"n": "scrape",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "scrape",
+"l": "MIT"
+},
+{
+"n": "setup-deploy",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "setup-deploy",
+"l": "MIT"
+},
+{
+"n": "setup-gbrain",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "setup-gbrain",
+"l": "MIT"
+},
+{
+"n": "ship",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "ship",
+"l": "MIT"
+},
+{
+"n": "site-architecture",
+"g": "Разное и работа с кодом",
+"r": "coreyhaines31/marketingskills",
+"p": "skills/site-architecture",
+"l": "MIT"
+},
+{
+"n": "skill-creator",
+"g": "Разное и работа с кодом",
+"r": "anthropics/skills",
+"p": "skills/skill-creator",
+"l": "не указана"
+},
+{
+"n": "skillify",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "skillify",
+"l": "MIT"
+},
+{
+"n": "spec",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "spec",
+"l": "MIT"
+},
+{
+"n": "sync-gbrain",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "sync-gbrain",
+"l": "MIT"
+},
+{
+"n": "three-d-finishing",
+"g": "Разное и работа с кодом",
+"r": "remi-kailli/blender-procedural-animation-skill",
+"p": "skills/three-d-finishing",
+"l": "своя, прочитай у автора"
+},
+{
+"n": "three-d-hands-contacts",
+"g": "Разное и работа с кодом",
+"r": "remi-kailli/blender-procedural-animation-skill",
+"p": "skills/three-d-hands-contacts",
+"l": "своя, прочитай у автора"
+},
+{
+"n": "three-d-lookdev",
+"g": "Разное и работа с кодом",
+"r": "remi-kailli/blender-procedural-animation-skill",
+"p": "skills/three-d-lookdev",
+"l": "своя, прочитай у автора"
+},
+{
+"n": "three-d-mise-en-scene",
+"g": "Разное и работа с кодом",
+"r": "remi-kailli/blender-procedural-animation-skill",
+"p": "skills/three-d-mise-en-scene",
+"l": "своя, прочитай у автора"
+},
+{
+"n": "three-d-modeling",
+"g": "Разное и работа с кодом",
+"r": "remi-kailli/blender-procedural-animation-skill",
+"p": "skills/three-d-modeling",
+"l": "своя, прочитай у автора"
+},
+{
+"n": "three-d-quality-review",
+"g": "Разное и работа с кодом",
+"r": "remi-kailli/blender-procedural-animation-skill",
+"p": "skills/three-d-quality-review",
+"l": "своя, прочитай у автора"
+},
+{
+"n": "three-d-staging",
+"g": "Разное и работа с кодом",
+"r": "remi-kailli/blender-procedural-animation-skill",
+"p": "skills/three-d-staging",
+"l": "своя, прочитай у автора"
+},
+{
+"n": "unfreeze",
+"g": "Разное и работа с кодом",
+"r": "garrytan/gstack",
+"p": "unfreeze",
+"l": "MIT"
+},
+{
+"n": "vfx-text-cursor",
+"g": "Разное и работа с кодом",
+"r": "nexu-io/open-design",
+"p": "skills/vfx-text-cursor",
+"l": "Apache-2.0"
+},
+{
+"n": "wpds",
+"g": "Разное и работа с кодом",
+"r": "nexu-io/open-design",
+"p": "skills/wpds",
+"l": "Apache-2.0"
+}
+]

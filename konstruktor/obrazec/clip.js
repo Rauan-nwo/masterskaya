@@ -1,0 +1,16 @@
+// Проба героя из ателье: подходит, останавливается, радуется, зовёт за собой. Образец: отсюда начинают свою сцену.
+import * as T from 'three'; import {style} from '/lib/lico.js'; import {izAtelye} from '/lib/geroy.js'; import {loadMove,bindMove} from '/lib/moves.js'; import {pozy} from '/lib/pozy.js'
+const FPS=60,DUR=7,W=innerWidth,H=innerHeight,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)}
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,powerPreference:'high-performance'});R.setSize(W,H);document.body.append(R.domElement);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.NoToneMapping
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(26,W/H,.05,60),BG='#d5dbe6';sc.background=new T.Color(BG);sc.fog=new T.Fog(BG,8,18);const pol=new T.Mesh(new T.PlaneGeometry(60,60),new T.ShadowMaterial({opacity:.26}));pol.rotation.x=-Math.PI/2;pol.receiveShadow=true;sc.add(pol,new T.GridHelper(60,120,'#9aa3bb','#bcc4d5'))
+const key=new T.DirectionalLight('#fff',3.2);key.castShadow=true;key.shadow.mapSize.set(2048,2048);Object.assign(key.shadow.camera,{left:-2,right:2,top:2,bottom:-2,near:.1,far:14});key.shadow.normalBias=.006;sc.add(key,key.target)
+const st=style({lw:1.5*H/1080+.3});st.U.res.value.set(W,H);const h=await izAtelye('geroy.json',st);sc.add(h.hero);h.hero.updateMatrixWorld(true)
+// шаг начинается позади и заканчивается в нуле; потом стойка и жест
+const telo=(await (await fetch('geroy.json')).json()).тело||{},muzh=+telo.мужское||telo.грудь<=-.5,mv=await loadMove(`/lib/hodba/${muzh?'shag_m':'shag_zh'}.json`),KP=.34,TW=2.4,w0=bindMove(h,mv,{fps:FPS}),N=Math.min(w0.N-1,TW*FPS),p1=w0.where(N),shag=bindMove(h,mv,{fps:FPS,at:[-p1.x,-p1.z]}),zov=bindMove(h,await loadMove('moves/028_beckon.json'),{fps:FPS}),stoit=pozy(h)
+const kn=Object.keys(h.B),snim=()=>({q:kn.map(n=>h.B[n].o.quaternion.clone()),p:h.B.Hips.o.position.clone()}),smes=(a,k)=>{kn.forEach((n,i)=>h.B[n].o.quaternion.slerpQuaternions(a.q[i],h.B[n].o.quaternion.clone(),k));h.B.Hips.o.position.lerpVectors(a.p,h.B.Hips.o.position.clone(),k)}
+const T1=TW,T2=4.0;let bylo=-9
+const poza=t=>{if(t<T1){shag.pose(t*FPS);for(const s of ['Left','Right'])h.fingers(s,KP);return}if(t<T2){shag.pose(N);const a=snim();stoit(t,{pokoy:1},{});smes(a,ss(T1,T1+.35,t));return}stoit(t,{pokoy:1},{});const a=snim(),f=Math.min(zov.N-1,(t-T2)*FPS);zov.pose(f);for(const s of ['Left','Right'])h.fingers(s,.1);smes(a,ss(T2,T2+.35,t))}
+const kadr=(t,dt,rs)=>{poza(t);h.hero.updateMatrixWorld(true);h.swing(dt,rs);const r=ss(2.5,2.8,t),b=t%2.9;h.setFace({спокойно:1-r,радость:r},{blink:b<.07?b/.07:b<.2?1-(b-.07)/.13:0})}
+window.scene3={canvas:R.domElement,frames:DUR*FPS,frame(i){const t=i/FPS;if(i!==bylo+1){for(let k=Math.max(0,i-40);k<i;k++)kadr(k/FPS,1/FPS,k===Math.max(0,i-40))}kadr(t,1/FPS,i===0);bylo=i
+  const S=h.F.rost,u=ss(.6,3.4,t),c=h.wpos(h.B.Hips.o),D=S*(3.4-1.55*u);cam.position.set(Math.sin(.42)*D,S*(.62+.18*u),Math.cos(.42)*D+c.z*(1-u));cam.lookAt(c.x*(1-u),S*(.50+.26*u),c.z*(1-u))
+  const kd=new T.Vector3(-.21,.74,.64).normalize();st.U.keyD.value.copy(kd);key.target.position.set(c.x,.8,c.z);key.position.copy(key.target.position).addScaledVector(kd,6);key.target.updateMatrixWorld();R.render(sc,cam)}};window.ready=true

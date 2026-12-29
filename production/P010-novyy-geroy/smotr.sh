@@ -1,0 +1,7 @@
+# страница одним файлом: bash smotr.sh -> страница головы, имя - в geroy.json, golova (открывается двойным щелчком)
+cd "$(dirname "$0")"; mkdir -p _s; python -X utf8 listy_dlya_stranicy.py; cat > _s/esb.mjs <<'J'
+import {createRequire} from 'node:module'; import {existsSync,readFileSync as r,writeFileSync as w} from 'node:fs'; import path from 'node:path'
+const HUM=path.resolve('../..')+'/',es=createRequire(HUM+'package.json')('esbuild'),lib=path.resolve('../../three/lib'),o=await es.build({entryPoints:['smotr.js'],bundle:true,format:'esm',minify:true,write:false,logLevel:'error',plugins:[{name:'p',setup(b){b.onResolve({filter:/^\/lib\//},a=>({path:path.join(lib,a.path.slice(5))}));b.onResolve({filter:/^three$/},()=>({path:HUM+'node_modules/three/build/three.module.js'}));b.onResolve({filter:/^three\/addons\//},a=>({path:HUM+'node_modules/three/examples/jsm/'+a.path.slice(13)}))}}]})
+let h=r('smotr.html','utf8');['lico.json','golova.bin','volosy.bin','uho.bin','_s/listy.json','rot.json'].forEach((f,i)=>h=h.replace(`>F${i+1}<`,()=>'>'+r(f).toString('base64')+'<'));if(existsSync('veshi.bin'))h=h.replace('<script type="module">',()=>'<script type="text/plain" id="veshi.bin">'+r('veshi.bin').toString('base64')+'</script><script type="module">');h=h.replace('>CODE<',()=>'>'+o.outputFiles[0].text.replace(/<\/script/g,'<\\/script')+'<');const g=JSON.parse(r('geroy.json','utf8'));h=h.replaceAll('Новая героиня',g.imya_golovy||g.imya);w(g.golova||'golova.html',h);console.log('страница, МБ',(h.length/1e6).toFixed(1))
+J
+node _s/esb.mjs
